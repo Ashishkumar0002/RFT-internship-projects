@@ -1,0 +1,24 @@
+# Local datasets are private by default. Never force-add a real dataset.
+*.csv
+*.scv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+
+# Only manually reviewed, wholly synthetic test fixtures belong here.
+!tests/fixtures/synthetic/**/*.csv
+!tests/fixtures/synthetic/**/*.tsv
+!tests/fixtures/synthetic/**/*.jsonl
