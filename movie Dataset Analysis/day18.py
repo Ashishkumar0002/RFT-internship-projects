@@ -1,10 +1,23 @@
+import argparse
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import seaborn as sns
 
 # ---------- READ CSV ----------
+parser = argparse.ArgumentParser(description="Analyze a movie dataset.")
+parser.add_argument("csv_path", nargs="?", type=Path,
+                    default=Path(__file__).resolve().parent / "movies.scv",
+                    help="CSV-format movie file (default: colocated movies.scv)")
+args = parser.parse_args()
+
+# The repository's existing data file has the .scv spelling; keep it intact.
+if not args.csv_path.is_file():
+    parser.error(f"Movie CSV not found: {args.csv_path}")
+
 data = []
 
-with open("movies.csv", "r") as f:
+with args.csv_path.open("r", encoding="utf-8") as f:
     next(f)
 
     for line in f:
