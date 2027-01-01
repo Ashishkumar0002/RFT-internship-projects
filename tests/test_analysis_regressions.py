@@ -11,7 +11,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 MOVIE = ROOT / "movie Dataset Analysis" / "day18.py"
 DIST = ROOT / "Distribution Analysis" / "day13.py"
-LOGS = [ROOT / "simple log analyzer" / "day4.py",
+LOGS = [ROOT / "Log Analyzer Day 4" / "day4.py",
         ROOT / "Simple log analyzer" / "day10.py"]
 
 
